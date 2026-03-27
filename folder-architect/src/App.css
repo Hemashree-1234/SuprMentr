@@ -1,0 +1,13 @@
+.App {
+  text-align: center;
+  font-family: Arial;
+}
+
+button {
+  margin: 5px;
+  padding: 6px 10px;
+}
+
+div {
+  margin-top: 10px;
+}
